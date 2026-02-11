@@ -1,0 +1,1 @@
+{"id": "eval_1", "speech": "data/sft_1.wav", "conversations": [{"from": "human", "value": "<speech>\nPlease directly answer the questions in the user's speech."}]}
